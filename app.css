@@ -149,3 +149,4 @@ main:has(.diary){--paper:light-dark(#fffaf0,#2b221a);--rule:light-dark(#e3d6bd,#
 .spb{margin:2px 0 8px}.spb>button{padding-left:0}.spl{list-style:none;padding:0;margin:6px 0 0}.spl li{padding:10px 0;border-top:1px solid var(--line);font-family:Figtree,Inter,sans-serif}.spl .row{gap:8px;margin-top:6px}.spl .row button{min-height:42px;padding:6px 14px}.paper .spb{background:none}
 
 .whoq{margin:10px 0 0;padding:16px 18px;border-radius:14px;background:var(--tint)}.whoq blockquote{margin:0;font-size:21px;line-height:1.45;text-wrap:pretty}.whoq blockquote::before{content:"“"}.whoq blockquote::after{content:"”"}.whoq figcaption{margin-top:10px}
+.paper textarea.dn{min-height:102px;width:100%;margin-bottom:12px}.dns h3 label{font:inherit;color:inherit;margin:0}
