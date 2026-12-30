@@ -155,5 +155,84 @@ const PHOTOS={
 "CC BY-SA 4.0",
 "https://commons.wikimedia.org/wiki/File:Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg"
 ]
+],
+"bethesda": [
+[
+"i38a986.jpg",
+"What is left of the Pool of Bethesda, beside St Anne’s Church",
+"Berthold Werner",
+"public domain",
+"https://commons.wikimedia.org/wiki/File:Jerusalem_Bethesda_BW_1.JPG"
+]
+],
+"siloam": [
+[
+"iaef9c2.jpg",
+"The steps of the Pool of Siloam from the time of Jesus",
+"Tamar Hayardeni",
+"CC BY 3.0",
+"https://commons.wikimedia.org/wiki/File:Siloam75.jpg"
+]
+],
+"cana": [
+[
+"i325206.jpg",
+"Khirbet Qana, the ruin many archaeologists take for Cana",
+"דותן דני",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:IHM_%D7%A4%D7%99%D7%A6%D7%95%D7%9C_%D7%A2%D7%9D_%D7%A9%D7%91%D7%99%D7%9C_%D7%9B%D7%97%D7%95%D7%9C_%D7%9C%D7%97%D7%95%D7%A8%D7%91%D7%AA_%D7%A7%D7%A0%D7%94_1.jpeg"
+],
+[
+"iac1a63.jpg",
+"A church in Kafr Kanna, which most pilgrims visit as Cana",
+"Chris06",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Catholic_Wedding_Church_(Kafr_Kana)_(01).jpg"
+]
+],
+"gerizim": [
+[
+"ib3cda3.jpg",
+"Mount Gerizim from the air",
+"יאיר דב",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:%D7%A8%D7%9B%D7%A1_%D7%94%D7%A8_%D7%92%D7%A8%D7%99%D7%96%D7%99%D7%9D.jpg"
+]
+],
+"sychar": [
+[
+"ia4a34f.jpg",
+"Tell Balata in Nablus, close to Jacob’s well, from the air",
+"יאיר דב",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:%D7%A9%D7%9B%D7%9D_%D7%94%D7%A2%D7%AA%D7%99%D7%A7%D7%94.jpg"
+]
+],
+"bethbeyond": [
+[
+"ib3031d.jpg",
+"Al-Maghtas in Jordan, honoured as the place of baptism",
+"Producer",
+"CC BY 2.5",
+"https://commons.wikimedia.org/wiki/File:Bethany_(5).JPG"
+]
+],
+"ephraim": [
+[
+"i49c6ac.jpg",
+"Taybeh today, probably the Ephraim of John",
+"Ralf Lotys",
+"CC BY 3.0",
+"https://commons.wikimedia.org/wiki/File:2010-08_Taybeh_05.jpg"
+]
+],
+"kidron": [
+[
+"ib3988b.jpg",
+"The Kidron Valley at Jerusalem",
+"Chris Yunker",
+"CC BY-SA 2.0",
+"https://commons.wikimedia.org/wiki/File:Jerusalem_Kidron_Valley_(2542414067).jpg"
+]
 ]
 };
