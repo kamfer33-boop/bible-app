@@ -66,4 +66,8 @@ const PICS={"Polycarp":["polycarp","Polycarp of Smyrna.jpg"],
 "Kathryn Kuhlman":["kathryn-kuhlman","Richard Roberts Kathryn Kuhlman.jpeg","OREA2000, CC BY-SA 4.0, cropped"],
 "William Branham":["william-branham","Rev. William M. Branham in Kansas City, 1947.jpg"],
 "Jack Coe":["jack-coe","Jack Coe in 1956.jpg"],
-"Charles E. Jefferson":["charles-e-jefferson","Rev. Dr. C. E. Jefferson (1927) (cropped).png"]};
+"Charles E. Jefferson":["charles-e-jefferson","Rev. Dr. C. E. Jefferson (1927) (cropped).png"],
+"B. H. Carroll":["b-h-carroll","https://archive.org/details/sermonslifesketc0000carr","Sermons and Life Sketch, about 1895, public domain"],
+"Clarence E. Macartney":["clarence-e-macartney","https://archive.org/details/historyoffirstpr00maca","his church history of 1913, public domain"],
+"Samuel Chadwick":["samuel-chadwick","https://archive.org/details/sim_zions-herald_1903-07-15_81_28","Zion's Herald, 15 July 1903, public domain, made lighter"],
+"Frank W. Boreham":["frank-w-boreham","https://fwboreham.blogspot.com/2007/03/boreham-and-this-photograph.html","taken by himself, 1911; out of copyright in Australia"]};
