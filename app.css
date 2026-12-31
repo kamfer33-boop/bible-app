@@ -150,3 +150,4 @@ main:has(.diary){--paper:light-dark(#fffaf0,#2b221a);--rule:light-dark(#e3d6bd,#
 
 .whoq{margin:10px 0 0;padding:16px 18px;border-radius:14px;background:var(--tint)}.whoq blockquote{margin:0;font-size:21px;line-height:1.45;text-wrap:pretty}.whoq blockquote::before{content:"“"}.whoq blockquote::after{content:"”"}.whoq figcaption{margin-top:10px}
 .paper textarea.dn{min-height:102px;width:100%;margin-bottom:12px}.dns h3 label{font:inherit;color:inherit;margin:0}
+.devo .read+.read,.devo .whoq+.read{margin-top:12px}
