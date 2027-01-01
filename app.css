@@ -171,3 +171,4 @@ a.btn{display:block;text-align:center;text-decoration:none;padding:13px 16px;bor
 
 .ppl{list-style:none;margin:20px 0 0;padding:0}.ppl li{margin:0 0 30px}.ppl label{display:block;text-align:center;margin:0 0 8px}.ppl .ppic.full{margin:12px auto 10px}
 .tickb{display:inline-flex;align-items:center;gap:10px;background:none;border:0;padding:8px 0;min-height:44px;font-weight:600;font-size:.9rem;color:inherit}.tickb i{width:22px;height:22px;border:2px solid currentColor;border-radius:5px;flex:none}.ppl .tickb{margin-top:4px}
+.ppl .pbt{justify-content:center;gap:4px 18px;margin:0 0 6px}.pl li:has(.ppic:not(.mini):not(.full)){align-items:center}.pl .ppic:not(.mini):not(.full) img{max-height:150px}.pladd .row{flex-wrap:wrap}
