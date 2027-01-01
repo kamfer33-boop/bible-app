@@ -96,6 +96,7 @@ figure{margin:14px 0}figure img{width:100%;border-radius:12px;display:block;back
 .lmap{width:100%;max-width:460px;display:block;margin:18px auto 6px}.lmap path{fill:none;stroke:var(--line);stroke-width:2}.lmap text{font:600 13px Figtree,sans-serif}.lmap [data-a]{cursor:pointer}.lo rect,.kt.lo{fill:light-dark(#ffe3a6,#6a5212);background:light-dark(#ffe3a6,#6a5212)}.ln rect,.kt.ln{fill:light-dark(#bfe3e0,#1d5660);background:light-dark(#bfe3e0,#1d5660)}.lo text,.ln text{fill:var(--ink)}.lc rect{fill:var(--lake)}.lc text{fill:var(--on)}.kt{display:inline-block;width:14px;height:14px;border-radius:7px;vertical-align:-2px;margin-inline-start:6px}
 /* prayer diary */
 main:has(.diary){--paper:light-dark(#fffaf0,#2b221a);--rule:light-dark(#e3d6bd,#4a3b2c);--pink:light-dark(#e2a596,#8a4f42);--inkc:light-dark(#2b3a67,#f0e3c8);--ansc:light-dark(#8a4b14,#f0b56b);--desk:light-dark(#efe2cc,#17110c);background:var(--desk);min-height:100dvh}
+.books{display:grid;grid-template-columns:1fr 1fr;margin-top:12px;border-bottom:3px solid var(--pink)}.books button{background:none;color:var(--soft);border-radius:10px 10px 0 0;padding:10px 6px;font-size:16px}.books [aria-pressed=true]{background:var(--paper);color:var(--ink);font-weight:700}
 .diary h1{font-family:Kalam,cursive;font-size:36px}.diary input{background:var(--paper);border-color:var(--rule)}.pf{gap:4px 18px;margin-top:6px}.pf button{color:var(--ink);font-size:15px}.pf [aria-pressed=true]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--pink)}
 .paper{position:relative;margin-top:10px;background:linear-gradient(90deg,#0000 41px,var(--pink) 41px,var(--pink) 42.500px,#0000 42.500px),var(--paper);border-radius:4px 16px 16px 4px;padding:22px 18px 26px 56px;box-shadow:0 1px 0 var(--rule),4px 5px 0 -1px var(--paper),5px 6px 0 -1px var(--rule),8px 10px 0 -2px var(--paper),9px 11px 0 -2px var(--rule),0 16px 30px #3a250f30}
 .paper::before{content:"";position:absolute;left:12px;top:26px;bottom:26px;width:14px;background:radial-gradient(circle at 7px 7px,var(--desk) 6px,#0000 6.500px) 0 0/14px 68px repeat-y}
@@ -177,3 +178,12 @@ a.btn{display:block;text-align:center;text-decoration:none;padding:13px 16px;bor
 .ppl .addpic{display:inline-flex;margin:4px 0}
 .pry.on{position:sticky;top:0;z-index:5;background:var(--bg);padding:2px 0 10px}.pry.on button{background:#b3261e;color:#fff}.pry audio{margin-top:8px}.pbe{justify-content:space-between;flex-wrap:wrap}
 .chk{display:flex;align-items:center;gap:12px;margin:14px 0 0;font-weight:600}.chk input{width:24px;height:24px;min-height:0;flex:none}.bkc summary small{display:block;font-weight:400;padding-left:18px}.bkc .read{margin:0 0 12px}
+.starts.two>:last-child:nth-child(odd){grid-column:1/-1}
+/* recorder buttons: a red dot with a circle around it; it beats while it records */
+[data-a=recpray],[data-a=record]{display:inline-flex;align-items:center;justify-content:center;gap:12px}
+[data-a=recpray]::before,[data-a=record]::before{content:"";flex:none;width:12px;height:12px;margin:5px;border-radius:50%;background:#d32f2f;outline:2px solid #d32f2f;outline-offset:3px}
+.pry.on button::before,.ron::before{background:#fff;outline-color:#fff}.ron{background:#b3261e;color:#fff}
+@media(prefers-reduced-motion:no-preference){.pry.on button::before,.ron::before{animation:beat 1.2s ease-in-out infinite}@keyframes beat{50%{opacity:.35}}}
+.pl li{scroll-margin:90px;transition:opacity .4s}.pl:has(.lit) li:not(.lit){opacity:.45}.pl li.lit .ink{font-weight:700}
+.paper .ppl{margin-top:8px}.paper .ppl textarea.ink{min-height:68px}.paper .ppl label.ink{background:none;font-size:24px}.pls .ex{margin:14px 0}
+.pbe{gap:0 14px}.pbe .tickb{flex:1 1 100%}.pbe .plain{font-size:14px;color:var(--soft);padding:6px 0}
