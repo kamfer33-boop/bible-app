@@ -49,6 +49,11 @@ const Store=(()=>{
       if(x?.app!=='mybible'||!x.docs||typeof x.docs!=='object')throw Error('format');
       for(const[k,d]of Object.entries(x.files||{})){const m=/^data:([^,]*?);base64,(.*)$/.exec(d);if(m)await tx('readwrite',s=>s.put(new Blob([Uint8Array.from(atob(m[2]),c=>c.charCodeAt(0))],{type:m[1]}),k))}
       Object.entries(x.docs).forEach(([id,v])=>{const{t,...o}=v;put(id,o)});if(api.error)throw Error('save')},
+    // For the Save button: reads back what is really on the phone. Gives the photos that are missing, or null when the writing itself isn't there
+    async check(pics=[]){
+      if(!local()&&!cloud)return null;
+      if(!cloud){try{const x=JSON.parse(localStorage.getItem(KEY));if(Object.entries(docs).some(([k,v])=>x[k]?.t!==v.t))return null}catch{return null}}
+      const bad=[];for(const p of pics)if(p.pic.src==='idb'){let b=null;try{b=await tx('readonly',s=>s.get(p.pic.ref))}catch{}if(!b?.size)bad.push(p)}return bad},
     async dropPhoto(p){try{p.src==='blob'?await assets?.delete(p.ref):await tx('readwrite',s=>s.delete(p.ref))}catch{}}};
   // resolves once the first cloud read has answered, or there is no cloud
   api.ready=(async()=>{
