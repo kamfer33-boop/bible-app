@@ -190,3 +190,4 @@ a.btn{display:block;text-align:center;text-decoration:none;padding:13px 16px;bor
 .sosh{width:100%;margin-top:10px;min-height:50px;font-size:17px;border-radius:16px;background:#b3261e;color:#fff}
 .helpme{width:100%;background:#b3261e;color:#fff;border:0}.sosc{text-align:center}.care.sosc{padding:12px 14px}.sosn{font-size:30px;line-height:1;margin-left:4px;vertical-align:-3px;font-variant-numeric:tabular-nums}.sosc .row{margin-top:10px}.sosc .row .grow{flex:1}.sosc>.go{width:100%;margin-top:10px}.sosp p+p{margin-top:10px}.sosh1{font-size:22px;font-weight:600}p.sosr{margin-top:10px}h2.sosr{margin-top:28px}.chk{display:flex;align-items:center;gap:10px;min-height:44px}.chk input{width:22px;height:22px;flex:none}
 @media(prefers-reduced-motion:no-preference){.sosc.flash{animation:sosf 1.5s ease-in-out infinite}@keyframes sosf{50%{box-shadow:0 0 0 4px #b3261e}}}
+.sosp{margin-top:28px}
