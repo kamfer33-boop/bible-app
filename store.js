@@ -30,6 +30,9 @@ const Store=(()=>{
       const id='a'+Date.now();let here=true;try{await tx('readwrite',s=>s.put(blob,id))}catch{here=false}
       if(cloud)try{const d=await new Promise((ok,no)=>{const r=new FileReader;r.onload=()=>ok(r.result.split(',')[1]);r.onerror=no;r.readAsDataURL(blob)});await db.doc('data/users/'+uid+'/lists/audio/'+id).set({d,m:blob.type});return{id,cloud:true}}catch{}
       if(!here)throw Error('save');return{id,cloud:false}},
+    // a prayer spoken aloud: written again and again while it is recorded, on this phone only
+    async putAudio(id,blob){delete urls[id];await tx('readwrite',s=>s.put(blob,id))},
+    async audioSize(id){try{return(await tx('readonly',s=>s.get(id)))?.size||0}catch{return 0}},
     async audioURL(id){
       if(urls[id])return urls[id];let b=null;try{b=await tx('readonly',s=>s.get(id))}catch{}
       if(!b){await api.ready;if(!db)throw Error('missing');const x=await db.doc('data/users/'+uid+'/lists/audio/'+id).get();if(!x.exists)throw Error('missing');const{d,m}=x.data();b=new Blob([Uint8Array.from(atob(d),c=>c.charCodeAt(0))],{type:m})}

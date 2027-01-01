@@ -175,3 +175,4 @@ a.btn{display:block;text-align:center;text-decoration:none;padding:13px 16px;bor
 .svd:empty{display:none}.svd{margin:8px 0 0;font-weight:600;color:var(--ink)}.svd.bad{color:#b3261e}.ptw{flex:1 1 100%;margin:6px 0 0;font-size:15px}
 .addpic{white-space:nowrap}.ppl .pbt .addpic span{line-height:0}
 .ppl .addpic{display:inline-flex;margin:4px 0}
+.pry.on{position:sticky;top:0;z-index:5;background:var(--bg);padding:2px 0 10px}.pry.on button{background:#b3261e;color:#fff}.pry audio{margin-top:8px}.pbe{justify-content:space-between;flex-wrap:wrap}
