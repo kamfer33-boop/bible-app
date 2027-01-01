@@ -176,3 +176,4 @@ a.btn{display:block;text-align:center;text-decoration:none;padding:13px 16px;bor
 .addpic{white-space:nowrap}.ppl .pbt .addpic span{line-height:0}
 .ppl .addpic{display:inline-flex;margin:4px 0}
 .pry.on{position:sticky;top:0;z-index:5;background:var(--bg);padding:2px 0 10px}.pry.on button{background:#b3261e;color:#fff}.pry audio{margin-top:8px}.pbe{justify-content:space-between;flex-wrap:wrap}
+.chk{display:flex;align-items:center;gap:12px;margin:14px 0 0;font-weight:600}.chk input{width:24px;height:24px;min-height:0;flex:none}.bkc summary small{display:block;font-weight:400;padding-left:18px}.bkc .read{margin:0 0 12px}
